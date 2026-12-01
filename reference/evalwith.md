@@ -171,7 +171,7 @@ x1 <- evalwith(output = "captured", cat("Helloworld\n"))
 str(x1)
 #> List of 7
 #>  $ rv     : NULL
-#>  $ runtime: num 0
+#>  $ runtime: num 0.001
 #>  $ output : chr "Helloworld"
 #>  $ message: chr(0) 
 #>  $ plot   : NULL
@@ -179,10 +179,10 @@ str(x1)
 #>  $ inputs : chr(0) 
 
 x2 <- evalwith(datadir_persistent = "missing", message = "captured", datadir())
-#> Warning: /tmp/Rtmpr07WOX/metabodeconplus/data does not exist. Please call `download_example_datasets()` first.
+#> Warning: /tmp/RtmpqVLA41/metabodeconplus/data does not exist. Please call `download_example_datasets()` first.
 str(x2)
 #> List of 7
-#>  $ rv     : chr "/tmp/Rtmpr07WOX/metabodeconplus/data"
+#>  $ rv     : chr "/tmp/RtmpqVLA41/metabodeconplus/data"
 #>  $ runtime: num 0.001
 #>  $ output : chr(0) 
 #>  $ message: chr(0) 
