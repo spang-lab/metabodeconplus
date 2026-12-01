@@ -21,7 +21,7 @@
   `main` there — the old `tobi` branch and the `2.0.x` version scheme
   it prepared are historical and no longer apply.
 - **Current line.** metabodeconplus is an early **`0.x`** package
-  (`DESCRIPTION` version is currently `0.22.4`; it is on CRAN since
+  (`DESCRIPTION` version is currently `0.22.5`; it is on CRAN since
   `0.22.0`). The classic *metabodecon* (1.x) continues to live separately at
   `github.com/spang-lab/metabodecon`, so existing workflows keep
   working while metabodeconplus evolves.

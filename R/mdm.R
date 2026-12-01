@@ -563,7 +563,7 @@ fit_lasso <- function(X, y, seed=1, nworkers=1L, nreps=5L) {
     lvs <- levels(y)
     par_ok <- nworkers > 1L && requireNamespace("doParallel", quietly=TRUE)
     if (par_ok) {
-        cl <- parallel::makeCluster(min(nworkers, 10L))
+        cl <- make_cluster(min(nworkers, 10L))
         doParallel::registerDoParallel(cl)
         on.exit(parallel::stopCluster(cl), add=TRUE)
     }

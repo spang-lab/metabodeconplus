@@ -1,3 +1,7 @@
+# metabodeconplus 0.22.5
+
+* Creating a pool of worker processes no longer fails if the randomly chosen port is taken by another process; it is now tried up to five times, each time with another port.
+
 # metabodeconplus 0.22.4
 
 * Added a citation entry: `citation("metabodeconplus")` now returns Schmidt et al. (2026), Metabolites 16(9):604, <doi:10.3390/metabo16090604>, and Haeckl et al. (2021) for the original algorithm.
